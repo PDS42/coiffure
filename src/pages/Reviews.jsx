@@ -1,5 +1,6 @@
+
 import React, { useState } from "react";
-import reviewsData from "../data/reviews";
+import reviewsData from "../components/data/reviews";
 import { motion } from "framer-motion";
 import { Star, Quote } from "lucide-react";
 

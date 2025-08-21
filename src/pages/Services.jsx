@@ -1,5 +1,6 @@
+
 import React, { useState } from "react";
-import servicesData from "../data/services";
+import servicesData from "../components/data/services";
 import { motion } from "framer-motion";
 import { Clock, Euro, Scissors, Palette, Sparkles, Heart } from "lucide-react";
 
