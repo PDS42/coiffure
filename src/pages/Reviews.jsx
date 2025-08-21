@@ -1,19 +1,10 @@
-import React, { useState, useEffect } from "react";
-import { Review } from "@/api/entities";
+import React, { useState } from "react";
+import reviewsData from "../data/reviews";
 import { motion } from "framer-motion";
 import { Star, Quote } from "lucide-react";
 
 export default function Reviews() {
-  const [reviews, setReviews] = useState([]);
-
-  useEffect(() => {
-    loadReviews();
-  }, []);
-
-  const loadReviews = async () => {
-    const data = await Review.list("-date");
-    setReviews(data);
-  };
+  const [reviews] = useState(reviewsData);
 
   const renderStars = (rating) => {
     return Array(5).fill(0).map((_, i) => (
@@ -63,7 +54,7 @@ export default function Reviews() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {reviews.map((review, index) => (
               <motion.div
-                key={review.id}
+                key={review.id || index}
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}

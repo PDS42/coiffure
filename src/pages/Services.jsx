@@ -1,5 +1,5 @@
-import React, { useState, useEffect } from "react";
-import { Service } from "@/api/entities";
+import React, { useState } from "react";
+import servicesData from "../data/services";
 import { motion } from "framer-motion";
 import { Clock, Euro, Scissors, Palette, Sparkles, Heart } from "lucide-react";
 
@@ -20,17 +20,8 @@ const categoryColors = {
 };
 
 export default function Services() {
-  const [services, setServices] = useState([]);
+  const [services] = useState(servicesData);
   const [activeCategory, setActiveCategory] = useState("all");
-
-  useEffect(() => {
-    loadServices();
-  }, []);
-
-  const loadServices = async () => {
-    const data = await Service.list();
-    setServices(data);
-  };
 
   const categories = ["all", "coupe", "couleur", "soin", "coiffage"];
   const filteredServices = activeCategory === "all" 
@@ -91,7 +82,7 @@ export default function Services() {
               
               return (
                 <motion.div
-                  key={service.id}
+                  key={service.id || index}
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: index * 0.1 }}
