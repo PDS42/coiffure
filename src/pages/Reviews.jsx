@@ -1,8 +1,8 @@
 
 import React, { useState } from "react";
-import reviewsData from "../components/data/reviews";
+import reviewsData from "../components/data/reviews"; // Updated import path
 import { motion } from "framer-motion";
-import { Star, Quote } from "lucide-react";
+import { Star, Quote, Calendar, User } from "lucide-react"; // Added Calendar and User
 
 export default function Reviews() {
   const [reviews] = useState(reviewsData);
@@ -16,7 +16,7 @@ export default function Reviews() {
     ));
   };
 
-  const averageRating = reviews.length > 0 
+  const averageRating = reviews.length > 0
     ? (reviews.reduce((sum, review) => sum + review.rating, 0) / reviews.length).toFixed(1)
     : 0;
 

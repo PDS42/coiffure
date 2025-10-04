@@ -1,66 +1,75 @@
 const reviewsData = [
   {
-    "client_name": "Sarah M.",
-    "rating": 5,
-    "comment": "Salon magnifique et équipe au top ! Ma coupe est parfaite, exactement ce que je voulais. L'accueil est chaleureux et professionnel.",
-    "service_type": "Coupe + Coloration",
-    "date": "2024-01-15"
+    id: 1,
+    client_name: "Sophie Martin",
+    rating: 5,
+    comment: "Excellente expérience ! L'équipe est très professionnelle et à l'écoute. Ma coupe est exactement ce que je voulais.",
+    service_type: "Coupe Femme",
+    date: "2024-01-15"
   },
   {
-    "client_name": "Thomas L.",
-    "rating": 5,
-    "comment": "Première fois dans ce salon et je suis ravi ! Coupe moderne, ambiance sympa, je recommande vivement.",
-    "service_type": "Coupe Homme",
-    "date": "2024-01-10"
+    id: 2,
+    client_name: "Thomas Dubois",
+    rating: 5,
+    comment: "Super salon, ambiance moderne et accueillante. Le résultat de ma coloration est parfait, je recommande vivement !",
+    service_type: "Coloration",
+    date: "2024-01-12"
   },
   {
-    "client_name": "Marie D.",
-    "rating": 5,
-    "comment": "Mon balayage est sublime ! L'équipe écoute vraiment nos attentes et le résultat dépasse mes espérances. Merci !",
-    "service_type": "Balayage",
-    "date": "2024-01-08"
+    id: 3,
+    client_name: "Marie Laurent",
+    rating: 4,
+    comment: "Très bon salon avec des coiffeurs talentueux. Juste un petit temps d'attente mais le résultat en vaut la peine.",
+    service_type: "Balayage",
+    date: "2024-01-10"
   },
   {
-    "client_name": "Lucas R.",
-    "rating": 4,
-    "comment": "Très bon salon, personnel compétent. Ma coupe correspond parfaitement à ce que je souhaitais.",
-    "service_type": "Coupe + Brushing",
-    "date": "2024-01-05"
+    id: 4,
+    client_name: "Jean Moreau",
+    rating: 5,
+    comment: "Mon coiffeur depuis 3 ans maintenant. Toujours impeccable, jamais déçu. Le meilleur salon de Marseille !",
+    service_type: "Coupe Homme",
+    date: "2024-01-08"
   },
   {
-    "client_name": "Emma B.",
-    "rating": 5,
-    "comment": "Salon moderne avec une ambiance détendue. Mon soin capillaire était parfait, mes cheveux n'ont jamais été aussi beaux !",
-    "service_type": "Soin Profond",
-    "date": "2024-01-03"
+    id: 5,
+    client_name: "Claire Rousseau",
+    rating: 5,
+    comment: "J'ai fait un soin capillaire et mes cheveux n'ont jamais été aussi beaux. Produits de qualité et service irréprochable.",
+    service_type: "Soin Capillaire",
+    date: "2024-01-05"
   },
   {
-    "client_name": "Antoine C.",
-    "rating": 5,
-    "comment": "Je suis client depuis 2 ans et toujours satisfait ! Équipe professionnelle et résultats au rendez-vous à chaque fois.",
-    "service_type": "Coupe Homme",
-    "date": "2023-12-28"
+    id: 6,
+    client_name: "Lucas Bernard",
+    rating: 4,
+    comment: "Bonne prestation, coiffeurs compétents. Le salon est bien situé sur la Canebière, facile d'accès.",
+    service_type: "Coupe & Barbe",
+    date: "2024-01-03"
   },
   {
-    "client_name": "Léa F.",
-    "rating": 5,
-    "comment": "Première expérience de lissage brésilien et c'est parfait ! Mes cheveux sont magnifiques, je recommande !",
-    "service_type": "Lissage Brésilien",
-    "date": "2023-12-20"
+    id: 7,
+    client_name: "Emma Petit",
+    rating: 5,
+    comment: "Sublime coiffure pour mon mariage ! L'équipe a su réaliser exactement ce que j'imaginais. Un grand merci !",
+    service_type: "Coiffure Événementielle",
+    date: "2023-12-28"
   },
   {
-    "client_name": "Pierre M.",
-    "rating": 4,
-    "comment": "Salon propre et moderne. Service de qualité, je reviendrai certainement.",
-    "service_type": "Coupe + Barbe",
-    "date": "2023-12-15"
+    id: 8,
+    client_name: "Alexandre Garcia",
+    rating: 5,
+    comment: "Premier rendez-vous dans ce salon et je ne suis pas déçu. Accueil chaleureux et résultat au top !",
+    service_type: "Coupe Homme",
+    date: "2023-12-20"
   },
   {
-    "client_name": "Camille T.",
-    "rating": 5,
-    "comment": "Coiffure de mariée exceptionnelle ! L'équipe a su créer exactement le style que je voulais pour mon mariage.",
-    "service_type": "Coiffure Mariée",
-    "date": "2023-12-10"
+    id: 9,
+    client_name: "Léa Fontaine",
+    rating: 5,
+    comment: "Le lissage brésilien que j'ai fait ici a transformé mes cheveux. Résultat magnifique qui dure longtemps !",
+    service_type: "Lissage Brésilien",
+    date: "2023-12-15"
   }
 ];
 

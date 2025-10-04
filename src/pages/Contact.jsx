@@ -1,23 +1,10 @@
 
 import React from "react";
-import { MapContainer, TileLayer, Marker, Popup } from "react-leaflet";
 import { motion } from "framer-motion";
 import { MapPin, Phone, Clock, Mail, Instagram, Facebook } from "lucide-react";
 import ContactForm from "../components/contact/ContactForm";
-import "leaflet/dist/leaflet.css";
-import L from "leaflet";
-
-// Fix for default markers
-delete L.Icon.Default.prototype._getIconUrl;
-L.Icon.Default.mergeOptions({
-  iconRetinaUrl: 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.7.1/images/marker-icon-2x.png',
-  iconUrl: 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.7.1/images/marker-icon.png',
-  shadowUrl: 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.7.1/images/marker-shadow.png',
-});
 
 export default function Contact() {
-  const salonCoordinates = [43.2965, 5.3698]; // Coordinates for La Canebière, Marseille
-
   return (
     <div className="min-h-screen bg-gray-50">
       {/* Hero */}
@@ -132,33 +119,18 @@ export default function Contact() {
               initial={{ opacity: 0, x: 30 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8 }}
-              className="bg-white rounded-2xl shadow-lg overflow-hidden"
+              className="bg-white rounded-2xl shadow-lg overflow-hidden h-96"
             >
-              <div className="p-6 border-b border-gray-100">
-                <h3 className="text-xl font-semibold text-gray-900">Notre Localisation</h3>
-                <p className="text-gray-600 mt-2">Trouvez-nous facilement au cœur de Marseille</p>
-              </div>
-              
-              <div className="h-96">
-                <MapContainer
-                  center={salonCoordinates}
-                  zoom={16}
-                  className="w-full h-full"
-                >
-                  <TileLayer
-                    attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-                    url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
-                  />
-                  <Marker position={salonCoordinates}>
-                    <Popup>
-                      <div className="text-center">
-                        <h4 className="font-semibold">La Cannebi' Hair</h4>
-                        <p className="text-sm text-gray-600">Avenue de La Canebière, 13001 Marseille</p>
-                      </div>
-                    </Popup>
-                  </Marker>
-                </MapContainer>
-              </div>
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2903.635193786984!2d5.367577315509!3d43.29655097913!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12c9c0c3c3c3c3c3%3A0x3c3c3c3c3c3c3c3c!2sLa%20Canebière%2C%20Marseille!5e0!3m2!1sfr!2sfr!4v1234567890123!5m2!1sfr!2sfr"
+                width="100%"
+                height="100%"
+                style={{ border: 0 }}
+                allowFullScreen=""
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                title="Localisation La Cannebi' Hair"
+              ></iframe>
             </motion.div>
           </div>
         </div>

@@ -1,12 +1,12 @@
 
-
-import React from "react";
+import React, { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { createPageUrl } from "@/utils";
-import { Scissors, Phone, MapPin, Instagram, Facebook } from "lucide-react";
+import { Scissors, Phone, MapPin, Instagram, Facebook, X, Menu } from "lucide-react";
 
 export default function Layout({ children, currentPageName }) {
   const location = useLocation();
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   const navigationItems = [
     { name: "Accueil", path: createPageUrl("Home") },
@@ -15,6 +15,14 @@ export default function Layout({ children, currentPageName }) {
     { name: "Avis", path: createPageUrl("Reviews") },
     { name: "Contact", path: createPageUrl("Contact") }
   ];
+
+  const toggleMobileMenu = () => {
+    setIsMobileMenuOpen(!isMobileMenuOpen);
+  };
+
+  const closeMobileMenu = () => {
+    setIsMobileMenuOpen(false);
+  };
 
   return (
     <div className="min-h-screen bg-white">
@@ -38,13 +46,13 @@ export default function Layout({ children, currentPageName }) {
                 <Scissors className="w-6 h-6 text-white transform -rotate-45" />
               </div>
               <div>
-                <h1 className="text-2xl font-bold text-gray-900 tracking-tight">La Cannebi' Hair</h1>
-                <p className="text-sm text-yellow-600 font-medium">Salon de Coiffure</p>
+                <h1 className="text-xl md:text-2xl font-bold text-gray-900 tracking-tight">La Cannebi' Hair</h1>
+                <p className="text-xs md:text-sm text-yellow-600 font-medium">Salon de Coiffure</p>
               </div>
             </Link>
 
-            {/* Navigation */}
-            <nav className="hidden md:flex space-x-8">
+            {/* Desktop Navigation */}
+            <nav className="hidden lg:flex space-x-8">
               {navigationItems.map((item) => (
                 <Link
                   key={item.name}
@@ -63,8 +71,8 @@ export default function Layout({ children, currentPageName }) {
               ))}
             </nav>
 
-            {/* CTA Button */}
-            <div className="hidden md:block">
+            {/* Desktop CTA Button */}
+            <div className="hidden lg:block">
               <Link
                 to={createPageUrl("Contact")}
                 className="bg-yellow-600 hover:bg-yellow-700 text-white px-6 py-3 rounded-full font-medium transition-all duration-300 transform hover:scale-105 shadow-lg"
@@ -74,15 +82,48 @@ export default function Layout({ children, currentPageName }) {
             </div>
 
             {/* Mobile Menu Button */}
-            <button className="md:hidden p-2">
-              <div className="w-6 h-6 flex flex-col justify-center space-y-1">
-                <div className="w-full h-0.5 bg-gray-700"></div>
-                <div className="w-full h-0.5 bg-gray-700"></div>
-                <div className="w-full h-0.5 bg-gray-700"></div>
-              </div>
+            <button 
+              onClick={toggleMobileMenu}
+              className="lg:hidden p-2 rounded-lg hover:bg-gray-100 transition-colors"
+              aria-label="Toggle menu"
+            >
+              {isMobileMenuOpen ? (
+                <X className="w-6 h-6 text-gray-700" />
+              ) : (
+                <Menu className="w-6 h-6 text-gray-700" />
+              )}
             </button>
           </div>
         </div>
+
+        {/* Mobile Menu */}
+        {isMobileMenuOpen && (
+          <div className="lg:hidden bg-white border-t border-gray-200 shadow-lg">
+            <nav className="max-w-7xl mx-auto px-4 sm:px-6 py-4 space-y-2">
+              {navigationItems.map((item) => (
+                <Link
+                  key={item.name}
+                  to={item.path}
+                  onClick={closeMobileMenu}
+                  className={`block px-4 py-3 rounded-lg font-medium transition-colors ${
+                    location.pathname === item.path
+                      ? 'bg-yellow-50 text-yellow-600'
+                      : 'text-gray-700 hover:bg-gray-50'
+                  }`}
+                >
+                  {item.name}
+                </Link>
+              ))}
+              <Link
+                to={createPageUrl("Contact")}
+                onClick={closeMobileMenu}
+                className="block w-full text-center bg-yellow-600 hover:bg-yellow-700 text-white px-6 py-3 rounded-full font-medium transition-colors mt-4"
+              >
+                Prendre RDV
+              </Link>
+            </nav>
+          </div>
+        )}
       </header>
 
       {/* Main Content */}
@@ -159,4 +200,3 @@ export default function Layout({ children, currentPageName }) {
     </div>
   );
 }
-
