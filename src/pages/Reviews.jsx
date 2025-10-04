@@ -34,7 +34,7 @@ export default function Reviews() {
               Avis <span className="text-yellow-400">Clients</span>
             </h1>
             <p className="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed mb-8">
-              Découvrez ce que nos clients pensent de leur expérience chez La Cannebi' Hair.
+              Découvrez ce que nos clients pensent de leur expérience chez La Canebi'Hair.
             </p>
 
             {/* Rating Summary */}

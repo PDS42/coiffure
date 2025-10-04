@@ -18,7 +18,7 @@ export default function AboutSection() {
             <div className="relative overflow-hidden rounded-2xl shadow-2xl">
               <img
                 src="https://images.unsplash.com/photo-1562322140-8baeececf3df?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
-                alt="Salon La Cannebi' Hair"
+                alt="Salon La Canebi'Hair"
                 className="w-full h-96 object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
@@ -53,7 +53,7 @@ export default function AboutSection() {
               </h2>
               
               <p className="text-xl text-gray-600 leading-relaxed mb-6">
-                Depuis plus de 15 ans, La Cannebi' Hair incarne l'art de la coiffure moderne 
+                Depuis plus de 15 ans, La Canebi'Hair incarne l'art de la coiffure moderne 
                 sur la mythique Canebière. Notre passion : révéler votre beauté unique à travers 
                 des créations sur-mesure.
               </p>

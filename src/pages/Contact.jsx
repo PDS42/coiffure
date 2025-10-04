@@ -129,7 +129,7 @@ export default function Contact() {
                 allowFullScreen=""
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Localisation La Cannebi' Hair"
+                title="Localisation La Canebi'Hair"
               ></iframe>
             </motion.div>
           </div>

@@ -46,7 +46,7 @@ export default function Layout({ children, currentPageName }) {
                 <Scissors className="w-6 h-6 text-white transform -rotate-45" />
               </div>
               <div>
-                <h1 className="text-xl md:text-2xl font-bold text-gray-900 tracking-tight">La Cannebi' Hair</h1>
+                <h1 className="text-xl md:text-2xl font-bold text-gray-900 tracking-tight">La Canebi'Hair</h1>
                 <p className="text-xs md:text-sm text-yellow-600 font-medium">Salon de Coiffure</p>
               </div>
             </Link>
@@ -141,7 +141,7 @@ export default function Layout({ children, currentPageName }) {
                 <div className="w-10 h-10 bg-gradient-to-br from-yellow-400 via-yellow-500 to-yellow-600 rounded-full flex items-center justify-center">
                   <Scissors className="w-5 h-5 text-white transform -rotate-45" />
                 </div>
-                <h3 className="text-xl font-bold">La Cannebi' Hair</h3>
+                <h3 className="text-xl font-bold">La Canebi'Hair</h3>
               </div>
               <p className="text-gray-300 leading-relaxed">
                 Votre salon de coiffure moderne au cœur de Marseille. 
@@ -193,7 +193,7 @@ export default function Layout({ children, currentPageName }) {
           </div>
 
           <div className="border-t border-gray-700 mt-8 pt-8 text-center">
-            <p className="text-gray-400">© 2024 La Cannebi' Hair. Tous droits réservés.</p>
+            <p className="text-gray-400">© 2024 La Canebi'Hair. Tous droits réservés.</p>
           </div>
         </div>
       </footer>

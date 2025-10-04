@@ -34,7 +34,7 @@ export default function HeroSection() {
           </h1>
           
           <p className="text-xl md:text-2xl text-gray-200 font-light leading-relaxed max-w-2xl mx-auto">
-            Bienvenue chez La Cannebi' Hair, votre salon de coiffure moderne 
+            Bienvenue chez La Canebi'Hair, votre salon de coiffure moderne 
             au cœur de Marseille où créativité et excellence se rencontrent.
           </p>
 
